@@ -1,0 +1,20 @@
+Customer Segmentation Analysis: Methodology and Findings
+The objective of this project was to perform a customer segmentation analysis for an e-commerce platform. The methodology was based on RFM (Recency, Frequency, Monetary) analysis, combined with K-means clustering techniques.
+
+Methodology
+Data Cleaning and Preparation: The process began with a fundamental data cleaning phase. Null and duplicate values were identified and removed. Subsequently, a crucial and proactive step was taken: a separate analysis of transactions with negative quantities, which were interpreted as returns. This step demonstrated a deep understanding of the data before proceeding with the main analysis.
+
+RFM Metrics Calculation: To ensure the accuracy of the model, a new dataset (df_sales) was created that excluded return transactions, using only actual sales. With this clean dataset, Recency, Frequency, and Monetary metrics were calculated for each customer.
+
+K-means Segmentation: The K-means algorithm was applied to group customers into segments. The Elbow Method was used to justify the choice of 3 clusters. The RFM metrics were scaled before segmentation to ensure each variable had equal weight in the model.
+
+Cluster Analysis and Profiling: The cluster profiles were analyzed using the original (unscaled) data for a meaningful business interpretation. This allowed each segment to be strategically named: "Champions", "Loyal Customers", and "At-Risk Customers".
+
+Key Findings and Results
+The clustering analysis revealed three clearly differentiated customer segments, which represent unique opportunities for the business:
+
+"VIP_clientss" Cluster: The most valuable segment, with the lowest recency (they bought most recently), the highest frequency, and the highest monetary value. Although it is the smallest group in number, it is the most profitable and loyal.
+
+"Regular_clients" Cluster: The most numerous and solid segment. They have a medium-to-high recency and frequency, and a considerable monetary value. They are the business's most important customer base.
+
+"Clients_risk" Cluster: The segment with the highest risk. Their recency is very high (they haven't bought in a long time), and their frequency and monetary value are the lowest.
